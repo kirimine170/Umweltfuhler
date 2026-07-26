@@ -1,0 +1,28 @@
+{
+  "protocol": "stadtgeist-ble-v1",
+  "crc": {
+    "name": "CRC-16/CCITT-FALSE",
+    "check_input_ascii": "123456789",
+    "check_value_hex": "29b1"
+  },
+  "frames": [
+    {
+      "name": "counter-telemetry",
+      "message_type": 16,
+      "flags": 1,
+      "sequence": 42,
+      "uptime_ms": 123456,
+      "payload_hex": "0102785634120101",
+      "frame_hex": "0110012a0040e20100080102785634120101a81f"
+    },
+    {
+      "name": "archangel-michael-telemetry",
+      "message_type": 16,
+      "flags": 1,
+      "sequence": 42,
+      "uptime_ms": 123456,
+      "payload_hex": "024d69636861656c",
+      "frame_hex": "0110012a0040e2010008024d69636861656cf131"
+    }
+  ]
+}
